@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ali Murtaza Bhutto - Curriculum Vitae</title>
-<meta name="description" content="Ali Murtaza Bhutto - AI Security Engineer, OSINT and Digital Forensics. MSc Cybersecurity.">
+<meta name="description" content="Ali Murtaza Bhutto - Security consultant and AI security researcher. MSc Cyber Security.">
 <style>
   :root{
     --ink:#1a1d21; --body:#33383d; --muted:#5a626b; --faint:#8a929b;
@@ -86,8 +86,9 @@
   .doi a{color:var(--faint); text-decoration:none; border-bottom:1px dotted var(--rule)}
   .doi a:hover{color:var(--accent); border-bottom-color:var(--accent)}
   .grid2{display:grid; grid-template-columns:1fr 1fr; gap:6px 32px}
-  .skillrow{margin:4px 0; font-size:13.7px}
-  .skillrow b{color:var(--ink); display:inline-block; min-width:96px}
+  .skillrow{margin:4px 0; font-size:13.7px; padding-left:100px; text-indent:-100px}
+  .skillrow b{color:var(--ink); display:inline-block; min-width:100px; text-indent:0}
+  li a, .proj p a{color:var(--accent)}
   .certs{font-size:13.7px; color:var(--body)}
   .note{font-size:12.5px; color:var(--faint); margin-top:4px}
   @media (max-width:640px){
@@ -140,7 +141,7 @@
 
   <header>
     <h1>Ali Murtaza Bhutto</h1>
-    <div class="role">AI Security Engineer . OSINT and Digital Forensics</div>
+    <div class="role">Security consultant and AI security researcher</div>
     <div class="contact">
       <a href="mailto:alibhutto101112@gmail.com">alibhutto101112@gmail.com</a>
       <a href="https://www.linkedin.com/in/alimurtazabhutto">linkedin.com/in/alimurtazabhutto</a>
@@ -148,12 +149,13 @@
       <a href="https://orcid.org/0009-0007-2787-943X">ORCID 0009-0007-2787-943X</a>
       <a href="https://huggingface.co/alib011">huggingface.co/alib011</a>
       <a href="https://www.kaggle.com/alimurtazabhutto">kaggle.com/alimurtazabhutto</a>
-      <span>Karachi, Pakistan . Remote</span>
+      <span>Karachi, Pakistan</span>
     </div>
   </header>
 
   <section>
-    <p class="summary">MSc Cybersecurity (SZABIST, Sindh HEC Indigenous Scholar) who builds production security systems across OSINT, digital forensics, and applied AI. Work spans intelligence-acquisition pipelines, cryptographic chain-of-custody tooling, agentic multi-agent systems, and the frameworks that keep open-source intelligence defensible and lawful. Currently building a multi-framework compliance platform at Complai and deploying multi-agent systems at OWS (openworkforce.systems).</p>
+    <h2>Research interests</h2>
+    <p class="summary">Security of LLM applications and agents: prompt injection and data leakage through the emails, documents and web pages that agents read, the reliability of LLM evaluation, LLM agents for threat intelligence, and governance of AI systems under ISO/IEC 42001 and the EU AI Act.</p>
   </section>
 
   <section>
@@ -161,69 +163,94 @@
 
     <div class="item">
       <div class="item-head">
-        <span><span class="item-title">Founding Engineer</span>, <span class="item-org">Complai</span></span>
-        <span class="item-meta">Ongoing</span>
+        <span><span class="item-title">Senior Information Security Consultant</span>, <span class="item-org">Confidential</span></span>
+        <span class="item-meta">Apr 2026 to present . Karachi</span>
       </div>
       <ul>
-        <li>Building a multi-framework compliance platform (early-stage startup).</li>
+        <li>Manage the ISO 27001 client portfolio, coordinating the experts and the audits, and the ISO/IEC 42001 (AI management system) portfolio.</li>
+        <li>Run the VAPT and network configuration review portfolio for multiple clients on a recurring basis.</li>
+        <li>OSINT, threat research and vulnerability analysis to find exposures; audit reports and remediation plans presented to CISOs and IT managers.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-head">
-        <span><span class="item-title">Multi-Agent Systems Engineer</span>, <span class="item-org">OWS (Open Workforce Systems)</span></span>
-        <span class="item-meta">Ongoing . Karachi</span>
+        <span><span class="item-title">Security and Assurance Engineering Lead (part-time)</span>, <span class="item-org">ComplAI</span></span>
+        <span class="item-meta">Sep 2026 to present</span>
       </div>
       <ul>
-        <li>Deploying autonomous multi-agent systems for lead generation, outreach, and operations workflows.</li>
+        <li>Own the authentication service, tenant-isolation tests and evidence-collection agent of a multi-tenant GRC platform.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-head">
-        <span><span class="item-title">Open-Source Data Acquisition Specialist</span>, <span class="item-org">Alphasearch</span></span>
-        <span class="item-meta">Apr 2025 to Apr 2026 . US (remote)</span>
+        <span><span class="item-title">OSINT and Data Acquisition Specialist</span>, <span class="item-org">AlphaSearch, Inc.</span></span>
+        <span class="item-meta">Apr 2025 to Mar 2026 . US (remote)</span>
       </div>
       <ul>
-        <li>Engineered scalable OSINT acquisition pipelines across a large and varied set of sources.</li>
-        <li>Designed high-performance scraping systems in Python and Selenium with custom concurrency patterns.</li>
-        <li>Operated containerised data pipelines on Docker and Linux with high availability.</li>
-        <li>Applied regex parsing, deduplication, and real-time enrichment on large datasets under OSINT and GDPR compliance.</li>
+        <li>Built and maintained the ingestion layer of a US business intelligence platform: Python and Selenium collectors for many open web sources, ETL that normalised and deduplicated high-volume public data, and Docker-based deployment.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-head">
-        <span><span class="item-title">Information Security Consultant</span>, <span class="item-org">CybeRisk Solutions</span></span>
-        <span class="item-meta">Jan 2025 to Feb 2026 . Karachi</span>
+        <span><span class="item-title">Information Security Consultant</span>, <span class="item-org">CybeRisk</span></span>
+        <span class="item-meta">Jan 2025 to Jan 2026 . Karachi</span>
       </div>
       <ul>
-        <li>Conducted security assessments against ISO 27001, NIST, and regional standards.</li>
-        <li>Performed penetration testing and vulnerability assessments for enterprise clients.</li>
-        <li>Led incident response and forensic investigations, with risk-rated technical reports and remediation plans.</li>
+        <li>ISO 27001 and NIST CSF gap assessments, penetration tests, incident response and digital forensic investigations for enterprise clients.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-head">
-        <span><span class="item-title">Red Team Operator and Business Analyst</span>, <span class="item-org">The Cosmic Dolphins</span></span>
-        <span class="item-meta">Apr 2023 to Feb 2025 . Switzerland (remote)</span>
+        <span><span class="item-title">Research Engineer, Cybersecurity and Red Team</span>, <span class="item-org">The Cosmic Dolphins SA</span></span>
+        <span class="item-meta">Apr 2023 to Jan 2025 . Switzerland (remote)</span>
       </div>
       <ul>
-        <li>Conducted firmware security reviews and identified vulnerabilities in embedded systems.</li>
-        <li>Developed and executed custom exploits to validate weaknesses, then verified patch effectiveness.</li>
-        <li>Authored security documentation aligning product requirements with technical implementation.</li>
+        <li>Firmware security reviews of IoT devices, exploit development to confirm findings, and threat modelling.</li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2>Selected Projects and Research</h2>
+    <h2>AI security and research software</h2>
 
     <div class="proj">
-      <div class="item-title"><a href="https://github.com/thunderstornX/forenix-oss">forenix-oss</a> . open-source OSINT-to-evidence platform</div>
-      <p>Turns public-source intelligence into tamper-evident, audit-ready evidence: a SHA-256 forward-chained audit log, three independent attestation backends (local, GitHub, Sigstore Rekor), and a multi-agent OSINT pipeline across six LLM providers, with an optional SAT auditability trace. TypeScript, Next.js, Prisma. Live at forenix.tech.</p>
-      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20329059">10.5281/zenodo.20329059</a></div>
+      <div class="item-title"><a href="https://github.com/thunderstornX/llm-red-team-toolkit">llm-red-team-toolkit</a> . OWASP LLM Top 10 probing</div>
+      <p>Adversarial probing harness for LLM deployments: 52 probes, 8 of them jailbreaks, aligned to the OWASP Top 10 for LLM applications (2025).</p>
+      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480444">10.5281/zenodo.20480444</a></div>
+      <div class="doi">Published: <a href="https://huggingface.co/datasets/alib011/llm-red-team-probes">Hugging Face dataset</a>, <a href="https://huggingface.co/spaces/alib011/llm-red-team-runner">Space</a>, and <a href="https://www.kaggle.com/code/alimurtazabhutto/distilbert-prompt-injection-detector-owasp-eval">Kaggle notebook</a></div>
+    </div>
+
+    <div class="proj">
+      <div class="item-title"><a href="https://huggingface.co/alib011/distilbert-prompt-injection">distilbert-prompt-injection</a> . Hugging Face model</div>
+      <p>DistilBERT text classifier fine-tuned to detect prompt-injection inputs.</p>
+    </div>
+
+    <div class="proj">
+      <div class="item-title"><a href="https://github.com/thunderstornX/agentic-osint-agent">agentic-osint-agent</a> . public-source investigation agent</div>
+      <p>LangGraph agent that investigates a public domain through read-only sources (WHOIS, DNS, Shodan InternetDB, GitHub code search, Wayback Machine) and cites a source for every claim.</p>
+      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480446">10.5281/zenodo.20480446</a></div>
+    </div>
+
+    <div class="proj">
+      <div class="item-title"><a href="https://github.com/thunderstornX/rag-threat-intel">rag-threat-intel</a> . threat-intelligence RAG</div>
+      <p>Retrieval pipeline over NVD CVE records and security PDFs (pgvector, Ollama), evaluating three chunking strategies on retrieval quality and answer faithfulness.</p>
+      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480465">10.5281/zenodo.20480465</a></div>
+    </div>
+
+    <div class="proj">
+      <div class="item-title"><a href="https://github.com/thunderstornX/ai-governance-checker">ai-governance-checker</a> . LLM governance audit</div>
+      <p>Pre-deployment governance audit of LLM system prompts against the OWASP Top 10 for LLM applications (2025), NIST AI RMF 1.0 and the EU AI Act.</p>
+      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480458">10.5281/zenodo.20480458</a></div>
+    </div>
+
+    <div class="proj">
+      <div class="item-title"><a href="https://github.com/thunderstornX/firmware-analysis-walkthrough">firmware-analysis-walkthrough</a> . firmware security pipeline</div>
+      <p>Reproducible firmware-security pipeline applied to OpenWRT 22.03.7 on the TP-Link Archer C7 v2 (MIPS): SquashFS extraction, dependency-to-CVE correlation against NVD and headless Ghidra analysis.</p>
+      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480608">10.5281/zenodo.20480608</a></div>
     </div>
 
     <div class="proj">
@@ -233,28 +260,9 @@
     </div>
 
     <div class="proj">
-      <div class="item-title"><a href="https://github.com/thunderstornX/agentic-osint-agent">agentic-osint-agent</a> . autonomous public-source OSINT</div>
-      <p>LangGraph ReAct agent over five read-only OSINT tools (WHOIS, DNS, Shodan InternetDB, GitHub dorks, Wayback) with a deterministic evidence ledger and a real 20-target benchmark.</p>
-      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480446">10.5281/zenodo.20480446</a></div>
-    </div>
-
-    <div class="proj">
-      <div class="item-title"><a href="https://github.com/thunderstornX/llm-red-team-toolkit">llm-red-team-toolkit</a> . OWASP LLM Top 10 probing</div>
-      <p>Adversarial harness of 52 probes, including 8 jailbreaks, mapped to the OWASP LLM Top 10 (2025), with a deterministic heuristic scorer and a runtime authorization gate.</p>
-      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480444">10.5281/zenodo.20480444</a></div>
-      <div class="doi">Published: <a href="https://huggingface.co/datasets/alib011/llm-red-team-probes">HuggingFace dataset</a>, <a href="https://huggingface.co/spaces/alib011/llm-red-team-runner">Space</a>, <a href="https://huggingface.co/alib011/distilbert-prompt-injection">model</a>, and <a href="https://www.kaggle.com/code/alimurtazabhutto/distilbert-prompt-injection-detector-owasp-eval">Kaggle notebook</a></div>
-    </div>
-
-    <div class="proj">
-      <div class="item-title"><a href="https://github.com/thunderstornX/ai-governance-checker">ai-governance-checker</a> . LLM governance audit</div>
-      <p>Pre-deployment risk evaluation of LLM system prompts against the OWASP LLM Top 10, NIST AI RMF 1.0, and the EU AI Act, with a reproducible labelled eval (rules-only F1 0.96).</p>
-      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480458">10.5281/zenodo.20480458</a></div>
-    </div>
-
-    <div class="proj">
-      <div class="item-title"><a href="https://github.com/thunderstornX/rag-threat-intel">rag-threat-intel</a> . sovereign threat-intel RAG</div>
-      <p>Retrieval-augmented CVE and threat-intel Q&amp;A on Ollama, pgvector, and FastAPI, comparing three chunking strategies with MRR and answer-faithfulness evaluation.</p>
-      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20480465">10.5281/zenodo.20480465</a></div>
+      <div class="item-title"><a href="https://github.com/thunderstornX/forenix-oss">forenix-oss</a> . open-source OSINT-to-evidence platform</div>
+      <p>Turns public-source intelligence into tamper-evident, audit-ready evidence: a SHA-256 forward-chained audit log, three independent attestation backends (local, GitHub, Sigstore Rekor), and a multi-agent OSINT pipeline across six LLM providers, with an optional SAT auditability trace. TypeScript, Next.js, Prisma. Live at forenix.tech.</p>
+      <div class="doi">DOI: <a href="https://doi.org/10.5281/zenodo.20329059">10.5281/zenodo.20329059</a></div>
     </div>
 
     <div class="proj">
@@ -266,7 +274,6 @@
       <a href="https://github.com/thunderstornX/osint-methodology-vault">osint-methodology-vault</a>,
       <a href="https://github.com/thunderstornX/meshtastic-security-audit">meshtastic-security-audit</a>,
       <a href="https://github.com/thunderstornX/docker-osint-stack">docker-osint-stack</a>,
-      <a href="https://github.com/thunderstornX/firmware-analysis-walkthrough">firmware-analysis-walkthrough</a>,
       <a href="https://github.com/thunderstornX/credential-leak-scanner">credential-leak-scanner</a>,
       <a href="https://github.com/thunderstornX/sovereign-llm-quickstart">sovereign-llm-quickstart</a>,
       <a href="https://github.com/thunderstornX/cursor-vibe-starter">cursor-vibe-starter</a>.
@@ -275,12 +282,24 @@
   </section>
 
   <section>
+    <h2>Merged open-source contributions</h2>
+    <ul>
+      <li><b>TruLens</b>: three analyzers for LLM-as-judge evaluation, covering score distributions, agreement between judge models, and A/B tests of judging criteria. <a href="https://github.com/truera/trulens/pull/2562">#2562</a>, <a href="https://github.com/truera/trulens/pull/2563">#2563</a>, <a href="https://github.com/truera/trulens/pull/2564">#2564</a></li>
+      <li><b>CIRCL vulnerability-lookup</b>: feeder for the AI Vulnerability Database (AVID). <a href="https://github.com/vulnerability-lookup/vulnerability-lookup/pull/442">#442</a></li>
+      <li><b>TheHive Cortex-Analyzers</b>: OpenCVE analyzer. <a href="https://github.com/TheHive-Project/Cortex-Analyzers/pull/1458">#1458</a></li>
+      <li><b>IntelOwl</b> and <b>MISP</b>: RDAP lookups for domain and IP registration data. <a href="https://github.com/intelowlproject/IntelOwl/pull/3760">#3760</a>, <a href="https://github.com/MISP/misp-modules/pull/785">#785</a></li>
+      <li><b>Maigret</b>: Neo4j Cypher export, turning account search results into a graph. <a href="https://github.com/soxoj/maigret/pull/2774">#2774</a></li>
+      <li><b>BBOT</b>: extraction of IP addresses and CIDR ranges from SPF TXT records. <a href="https://github.com/blacklanternsecurity/bbot/pull/3144">#3144</a></li>
+    </ul>
+  </section>
+
+  <section>
     <h2>Preprints</h2>
-    <p class="note">Master's-project preprints, self-archived on Zenodo.</p>
+    <p class="note">Self-archived on Zenodo. Not peer reviewed.</p>
     <ul>
       <li>OSINT in Action: a comparative study of OSINT tools for social-media and network intelligence. DOI <a href="https://doi.org/10.5281/zenodo.16921792">10.5281/zenodo.16921792</a></li>
       <li>Navigating the Legal Labyrinth: a framework for ethical and compliant OSINT operations. DOI <a href="https://doi.org/10.5281/zenodo.16924934">10.5281/zenodo.16924934</a></li>
-      <li>A Comprehensive Review of Meshtastic and Similar Networks: applications, security, and performance. DOI <a href="https://doi.org/10.5281/zenodo.16925037">10.5281/zenodo.16925037</a></li>
+      <li>A Comprehensive Review of Meshtastic and Similar Networks: applications, security, and performance (with A. Ansari). DOI <a href="https://doi.org/10.5281/zenodo.16925037">10.5281/zenodo.16925037</a></li>
     </ul>
   </section>
 
@@ -288,26 +307,27 @@
     <h2>Education</h2>
     <div class="item">
       <div class="item-head">
-        <span><span class="item-title">MSc, Cybersecurity</span>, <span class="item-org">SZABIST</span></span>
-        <span class="item-meta">2026 . Karachi</span>
+        <span><span class="item-title">MSc Cyber Security</span>, <span class="item-org">SZABIST University</span></span>
+        <span class="item-meta">Feb 2024 to Feb 2026 . Karachi</span>
       </div>
-      <div class="note">Department of Computing. Focus: open-source security and network intelligence. Sindh HEC Indigenous Full Scholarship.</div>
+      <div class="note">CGPA 3.39/4.00. Sindh HEC Indigenous Full Scholarship. Two independent research studies, on OSINT tools (supervisor Dr. Husnain Mansoor Ali) and on Meshtastic networks (supervisor Dr. Adeel Ansari).</div>
     </div>
     <div class="item">
       <div class="item-head">
-        <span><span class="item-title">BS, Computer Science (Cybersecurity)</span>, <span class="item-org">SZABIST</span></span>
-        <span class="item-meta">2023 . Karachi</span>
+        <span><span class="item-title">BS Computer Science</span>, <span class="item-org">SZABIST University</span></span>
+        <span class="item-meta">Sep 2019 to Sep 2023 . Karachi</span>
       </div>
-      <div class="note">Sindh Endowment Fund Full Merit Scholarship.</div>
+      <div class="note">CGPA 3.23/4.00. Sindh Endowment Fund Full Merit Scholarship.</div>
     </div>
   </section>
 
   <section>
     <h2>Skills</h2>
-    <div class="skillrow"><b>Languages</b> Python, TypeScript, Bash, C, R</div>
-    <div class="skillrow"><b>Security</b> OSINT pipelines, DFIR, threat intelligence, penetration testing, vulnerability assessment</div>
-    <div class="skillrow"><b>Tools</b> Burp Suite, Metasploit, Nmap, Wireshark, Nessus, Belkasoft, Docker</div>
-    <div class="skillrow"><b>Standards</b> ISO 27001, NIST CSF, GDPR, OWASP</div>
+    <div class="skillrow"><b>Programming</b> Python, C/C++, SQL, Bash, Linux, Docker, Selenium, ETL pipelines, PostgreSQL, Neo4j</div>
+    <div class="skillrow"><b>ML and LLMs</b> Hugging Face (DistilBERT fine-tuning), scikit-learn, RAG (pgvector, Ollama), LangGraph agents, Model Context Protocol (MCP), LLM evaluation</div>
+    <div class="skillrow"><b>Threat intel</b> OSINT collection and enrichment (RDAP, DNS, CVE), MISP, IntelOwl, TheHive Cortex</div>
+    <div class="skillrow"><b>Security</b> LLM red teaming (prompt injection, jailbreaks), penetration testing, VAPT, firmware analysis (Ghidra), digital forensics</div>
+    <div class="skillrow"><b>Standards</b> ISO/IEC 27001 and 42001, NIST CSF, NIST AI RMF, EU AI Act, OWASP</div>
   </section>
 
   <section>
@@ -345,7 +365,7 @@
       root.setAttribute('data-theme', 'dark');
       themeBtn.textContent = '☀️';
       themeBtn.title = 'Switch to light mode';
-      if (announce) showEgg('I care about your eyes — so here is a dark mode. 🌙');
+      if (announce) showEgg('I care about your eyes, so here is a dark mode. 🌙');
     } else {
       root.removeAttribute('data-theme');
       themeBtn.textContent = '🌙';
